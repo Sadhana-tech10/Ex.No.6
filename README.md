@@ -1,8 +1,8 @@
 # Ex.No.6 – AI-Assisted Programming and Debugging
 
-## DATE:
+## DATE:08/12/2026
 
-## REGISTER NO:
+## REGISTER NO:212225240129
 
 ## AIM
 
